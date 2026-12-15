@@ -2021,6 +2021,7 @@
   "divinehuntbegins.net",
   "djp.bz",
   "dkuu0e7n5jsyakv.xyz",
+  "dmapkcrashrepo.firebasestorage.app",
   "dmw.bz",
   "dmw.cc",
   "dns-1.co",
@@ -3724,6 +3725,7 @@
   "mmguardian.com",
   "mob-app-gw.spynger.net",
   "mob.eurotrans.kz",
+  "mobassistance.com",
   "mobdemo.info",
   "mobeespy.com",
   "mobellspy.com",
@@ -5048,6 +5050,7 @@
   "roadwide.net",
   "roaminginworld.com",
   "roamingtree.net",
+  "robco-pr-cl-pvznwvtrhv.dynamic-m.com",
   "robotscan.net",
   "rockalab.com",
   "rockbreakdown.com",
@@ -5840,6 +5843,7 @@
   "support.mtoolapp.biz",
   "support.phoneparental.com",
   "support.spyera.com",
+  "supportassistances.com",
   "supporto-mobile.it",
   "supportonline4me.com",
   "supportset.net",
@@ -7048,7 +7052,7 @@
   "ztb-news.com",
   "ztvnhmhm4zj95w3.xyz"
  ],
- "generatedAt": "2026-12-07",
+ "generatedAt": "2026-12-15",
  "ips": [
   "101.201.213.210",
   "103.43.17.99",
@@ -7116,6 +7120,7 @@
   "79.132.136.191",
   "79.132.141.31",
   "79.133.57.141",
+  "80.211.135.203",
   "82.146.35.54",
   "83.220.169.120",
   "89.46.67.218",
@@ -7617,6 +7622,9 @@
   "com.app.remote_control": [
    "Stalkerware Indicators of Compromise"
   ],
+  "com.app.smart.scan": [
+   "Robco Ultramob Indicators of Compromise"
+  ],
   "com.app.spy_call_recorder": [
    "Stalkerware Indicators of Compromise"
   ],
@@ -8115,6 +8123,9 @@
   "com.mit.viptrackpro": [
    "Stalkerware Indicators of Compromise"
   ],
+  "com.mkv.MobAssistance": [
+   "Robco Ultramob Indicators of Compromise"
+  ],
   "com.mmguardian.childapp": [
    "Stalkerware Indicators of Compromise"
   ],
@@ -8501,6 +8512,12 @@
   ],
   "com.smart.guardoffline": [
    "Stalkerware Indicators of Compromise"
+  ],
+  "com.smart.scan": [
+   "Robco Ultramob Indicators of Compromise"
+  ],
+  "com.smart.scan.installer": [
+   "Robco Ultramob Indicators of Compromise"
   ],
   "com.smartback": [
    "Stalkerware Indicators of Compromise"
@@ -9331,6 +9348,7 @@
   "com.app.keylogger",
   "com.app.recorder",
   "com.app.remote_control",
+  "com.app.smart.scan",
   "com.app.spy_call_recorder",
   "com.app.videorec",
   "com.apps.anti_theft",
@@ -9497,6 +9515,7 @@
   "com.minspy.v3",
   "com.mit.networkadapter",
   "com.mit.viptrackpro",
+  "com.mkv.MobAssistance",
   "com.mmguardian.childapp",
   "com.mmguardian.parentapp",
   "com.mmguardian.tabletsecurity",
@@ -9626,6 +9645,8 @@
   "com.sl360",
   "com.smart",
   "com.smart.guardoffline",
+  "com.smart.scan",
+  "com.smart.scan.installer",
   "com.smartback",
   "com.smstra.xanris",
   "com.snapch.monabcab",
@@ -9867,6 +9888,7 @@
   "mvt-project/mvt-indicators@main:2026-03-03_coruna_cryptowaters/coruna.stix2",
   "mvt-project/mvt-indicators@main:2026-04-23_ips_morpheus/morpheus.stix2",
   "mvt-project/mvt-indicators@main:2026-05-26_btmob/btmob.stix2",
-  "mvt-project/mvt-indicators@main:2026-04-09_sio_spyrtacus/spyrtacus.stix2"
+  "mvt-project/mvt-indicators@main:2026-04-09_sio_spyrtacus/spyrtacus.stix2",
+  "mvt-project/mvt-indicators@main:2026-12-03_robco_ultramob/ultramob.stix2"
  ]
 }
